@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Peng Coins (PC) — 7EVEN by pengplay</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/></head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+<div class="min-h-[1024px] flex flex-col bg-surface">
+<!-- GLOBAL NAVIGATION SHELL -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+<!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
+<a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm" href="index.html">
+<svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
+<rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
+<path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
+<path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
+</svg>
+<div class="flex items-baseline gap-gutter-xs">
+<span class="font-display text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">7EVEN</span>
+<span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by pengplay</span>
+</div>
+</a>
+<!-- Desktop Primary Nav -->
+<nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="index.html">
+<span data-design-text-token="label-lg">Overview</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="how-to-play.html">
+<span data-design-text-token="label-lg">How to Play</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="game-rules.html">
+<span data-design-text-token="label-lg">Game Rules</span>
+</a>
+<a aria-current="page" class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary" href="peng-coins.html">
+<span data-design-text-token="label-lg">Peng Coins</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="leaderboards.html">
+<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="faq.html">
+<span data-design-text-token="label-lg">FAQ</span>
+</a>
+</nav>
+<!-- Global Actions -->
+<div class="flex items-center gap-gutter-sm shrink-0">
+<!-- COMPONENT: button-primary -->
+<a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">Play 7EVEN</span>
+</a>
+<!-- Mobile Nav Toggle -->
+<!-- COMPONENT: button-icon -->
+<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+</div>
+</div>
+<!-- Responsive Mobile Navigation Drawer -->
+<div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg" hidden="" id="mobile-nav-drawer">
+<nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="index.html">
+<span data-design-text-token="label-lg">Overview</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="how-to-play.html">
+<span data-design-text-token="label-lg">How to Play</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="game-rules.html">
+<span data-design-text-token="label-lg">Game Rules</span>
+</a>
+<a aria-current="page" class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary" href="peng-coins.html">
+<span data-design-text-token="label-lg">Peng Coins</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="leaderboards.html">
+<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="faq.html">
+<span data-design-text-token="label-lg">FAQ</span>
+</a>
+</nav>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="flex-1" id="peng-coins">
+<!-- 1. HERO SECTION -->
+<section class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">THE 7EVEN ECONOMY</span>
+</div>
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance uppercase" data-design-text-token="display-lg">
+              Every coin has a <span class="italic text-primary">purpose.</span>
+</h1>
+<p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Meet Peng Coins (PC), the virtual currency powering the 7EVEN economy. Earn them, stake them, transfer them and build your fortune.
+            </p>
+</div>
+<!-- Prominent Gold PC Symbol Visual -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end">
+<div class="w-full max-w-sm bg-surface-container border border-primary/50 rounded-lg p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+<div class="relative w-36 h-36 flex items-center justify-center">
+<svg aria-hidden="true" fill="none" height="144" viewbox="0 0 144 144" width="144">
+<circle cx="72" cy="72" fill="#110E07" r="68" stroke="#D4AF37" stroke-width="1.5"></circle>
+<circle cx="72" cy="72" r="58" stroke="#4D4635" stroke-dasharray="4 4" stroke-width="1"></circle>
+<path d="M72 16L80 24L72 32L64 24L72 16Z" fill="#F2CA50"></path>
+<path d="M72 112L80 120L72 128L64 120L72 112Z" fill="#D4AF37"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display text-display-md-mobile md:text-display-md text-primary italic tracking-tight" data-design-text-token="display-md">PC</span>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Peng Coins</span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">OFFICIAL IN-GAME CURRENCY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. WHAT ARE PENG COINS? -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Currency Overview</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              What are Peng Coins?
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Peng Coins, abbreviated as PC, are the dedicated virtual currency powering every stake, payout, and transfer inside 7EVEN.
+            </p>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">INDIVIDUAL WALLETS</span>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Every player holds an individual electronic wallet linked to their Discord account.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">GAMEPLAY &amp; TRANSFERS</span>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                PC is used for placing 7EVEN stakes, receiving payouts, and sending player-to-player transfers.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NO MONETARY VALUE</span>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                PC is strictly fictional virtual currency with no real-world monetary value.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NON-REDEEMABLE</span>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                PC cannot be purchased with real-world money or redeemed for cash or prizes.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. THE PLAYER WALLET -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-5 flex flex-col gap-gutter-md">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Wallet Interface</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              The Player Wallet
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Your wallet tracks your current PC standing and keeps a clear record of every completed round and transfer.
+            </p>
+<ul class="flex flex-col gap-gutter-sm pt-gutter-xs">
+<li class="flex items-start gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary mt-2 shrink-0"></span>
+<span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Every player has an individual wallet that updates after completed transactions.</span>
+</li>
+<li class="flex items-start gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary mt-2 shrink-0"></span>
+<span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Inspect your available balance and transaction history at any time.</span>
+</li>
+<li class="flex items-start gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary mt-2 shrink-0"></span>
+<span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Choose to conceal your wallet balance from other server members.</span>
+</li>
+</ul>
+</div>
+<!-- Illustrative Wallet Mockup -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary">account_balance_wallet</span>
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">7EVEN Player Wallet</span>
+</div>
+<span class="px-gutter-sm py-gutter-xs rounded bg-primary/15 border border-primary/40 font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">ILLUSTRATIVE EXAMPLE</span>
+</div>
+<!-- Balance & Privacy Row -->
+<div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Available Balance (Example)</span>
+<span class="font-display text-display-md-mobile md:text-display-md text-primary tabular-nums" data-design-text-token="display-md">2,450 PC</span>
+</div>
+<div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant self-start sm:self-center">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-secondary">visibility_off</span>
+<span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Public Visibility: Hidden</span>
+</div>
+</div>
+<!-- Illustrative Transaction Records -->
+<div class="flex flex-col gap-gutter-sm">
+<span class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Recent Activity (Example)</span>
+<div class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
+<div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-success">arrow_downward</span>
+<span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Cash-out Settlement</span>
+</div>
+<span class="font-mono text-mono-md text-success tabular-nums" data-design-text-token="mono-md">+420 PC</span>
+</div>
+<div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-secondary">swap_horiz</span>
+<span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Player Transfer (incl. 5% fee)</span>
+</div>
+<span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">-1,050 PC</span>
+</div>
+<div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-primary">redeem</span>
+<span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Recovery Bonus Claimed</span>
+</div>
+<span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">+300 PC</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. EARNING PC & 5. USING PC -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+<!-- 4. Earning PC -->
+<div class="flex flex-col gap-gutter-lg">
+<div class="flex flex-col gap-gutter-sm">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Inflows</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Earning PC
+              </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Your gameplay outcomes determine whether you earn or lose PC during a round. Additional PC can be obtained through supported community systems.
+              </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary">trophy</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Gameplay Payouts</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Earn PC by cashing out after safe steps or completing all seven columns.
+                </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary">refresh</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recovery Bonus</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Eligible players with depleted wallets can claim a recovery grant.
+                </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary">military_tech</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Achievements</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Milestone rewards and badges where supported by the active season.
+                </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary">event</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Community Events</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Special community challenges and server events where supported.
+                </p>
+</div>
+</div>
+</div>
+<!-- 5. Using PC -->
+<div class="flex flex-col gap-gutter-lg">
+<div class="flex flex-col gap-gutter-sm">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Utility</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Using PC
+              </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Peng Coins circulate strictly within 7EVEN's virtual economy through active play and member-to-member transfers.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md divide-y divide-outline-variant">
+<div class="p-gutter-lg flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">casino</span>
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Placing Stakes in 7EVEN</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Commit PC from your available balance to enter a seven-column round.
+                  </p>
+</div>
+</div>
+<div class="p-gutter-lg flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">paid</span>
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Receiving Cash-out Payouts</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Successful cash-outs and full-run completions credit PC directly to your wallet.
+                  </p>
+</div>
+</div>
+<div class="p-gutter-lg flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">send</span>
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Transferring PC to Server Members</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Send PC to eligible players within the same Discord server.
+                  </p>
+</div>
+</div>
+<div class="p-gutter-lg flex items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">percent</span>
+<div class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Paying the Transfer Fee</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Senders cover the 5% economy transfer fee on every player-to-player transfer.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. PLAYER-TO-PLAYER TRANSFERS -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-6 flex flex-col gap-gutter-md">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Member Transfers</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Player-to-Player Transfers
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Players can transfer PC to other eligible members of the same Discord server. All transfers are logged electronically and subject to available wallet balances, server membership verification, and system restrictions.
+            </p>
+<p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              The sender pays a 5% transfer fee in addition to the transfer amount, while the recipient receives the remaining transfer amount.
+            </p>
+</div>
+<!-- Visual Transfer Breakdown Example -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Transfer Breakdown Example</span>
+<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">5% SENDER FEE</span>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+<span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Transfer amount</span>
+<span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">1,000 PC</span>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+<span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Transfer fee (5% paid by sender)</span>
+<span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">50 PC</span>
+</div>
+<div class="bg-surface-container-low border border-primary/50 rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recipient receives</span>
+<span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">950 PC</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. RECOVERY BONUS -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-5 bg-surface-container border border-primary/40 rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">MAXIMUM CAP</span>
+<div class="flex items-baseline gap-gutter-sm">
+<span class="font-display text-display-lg-mobile md:text-display-lg text-primary tabular-nums" data-design-text-token="display-lg">500 PC</span>
+</div>
+<p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Maximum recovery bonus ceiling. Actual amounts vary and are never automatically guaranteed to every player.
+            </p>
+</div>
+<div class="lg:col-span-7 flex flex-col gap-gutter-md">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Wallet Recovery</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Recovery Bonus
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              The Recovery Bonus is designed to help players who have depleted their wallets return to gameplay.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Activity-Based Eligibility</span>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Eligibility depends on player activity and prior spending behaviour.
+                </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Variable &amp; Cooldown-Bound</span>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  The actual bonus amount may vary and is subject to system eligibility and cooldown restrictions.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. THE 7EVEN ECONOMY CIRCULATION DIAGRAM -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-sm max-w-prose">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Circulation Loop</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              The 7EVEN Economy
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              The 7EVEN economy operates entirely on virtual currency. Player balances rise and fall naturally through gameplay outcomes, transfers, and recovery mechanics.
+            </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">01 · EARN</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Players Earning PC</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                PC enters player wallets via successful rounds, supported achievements, and community events.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">02 · STAKE</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Players Staking PC</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Players commit PC from their wallet to start each seven-column minefield round.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-success" data-design-text-token="mono-sm">03 · PAYOUT</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Successful Payouts</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Cashing out or clearing Column 7 returns multiplied PC back to the player's wallet.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-error" data-design-text-token="mono-sm">04 · RISK</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Failed Rounds</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Hitting a mine removes the round's stake from the player's balance.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">05 · CIRCULATE</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Player Transfers</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Members send PC across the server while the 5% fee acts as a natural economy sink.
+              </p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">06 · RECOVER</span>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Recovery Bonuses</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Eligible depleted wallets can claim a bounded Recovery Bonus to re-enter play.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. IMPORTANT CURRENCY NOTICE -->
+<section class="py-section-sm border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+<aside aria-label="Important Currency Notice" class="bg-surface-container-low border border-primary/50 rounded-md p-gutter-lg md:p-gutter-xl flex flex-col sm:flex-row items-start gap-gutter-md">
+<span aria-hidden="true" class="material-symbols-outlined text-headline-sm text-primary shrink-0">info</span>
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Important Currency Notice</h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Peng Coins are fictional virtual currency used exclusively within supported pengplay experiences. They have no real-world monetary value, cannot be redeemed for cash and are not a financial asset.
+              </p>
+</div>
+</aside>
+</div>
+</section>
+<!-- 10. FUTURE PENGPLAY ECOSYSTEM -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+<div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-xl md:p-section-sm flex flex-col gap-gutter-md max-w-3xl">
+<div class="flex flex-wrap items-center gap-gutter-sm">
+<span class="px-gutter-sm py-gutter-xs rounded bg-primary/15 border border-primary/40 font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PLANNED FUTURE VISION</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance uppercase" data-design-text-token="display-md">
+              One currency. <span class="italic text-primary">Many worlds.</span>
+</h2>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Peng Coins are part of a bigger pengplay vision. As the pengplay universe grows, PC is intended to connect players across more games, experiences and digital rewards.
+            </p>
+<p class="font-body text-body-sm text-outline text-pretty" data-design-text-token="body-sm">
+              Note: Cross-game wallet integration and additional spending opportunities are planned future developments and are not currently available features.
+            </p>
+</div>
+</div>
+</section>
+<!-- 11. FINAL CALL TO ACTION -->
+<section class="py-section-sm md:py-section-lg bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+<div class="flex flex-col gap-gutter-sm max-w-prose">
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Your next move is worth something.
+              </h2>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Jump into 7EVEN and start building your PC balance.
+              </p>
+</div>
+<div class="shrink-0">
+<!-- COMPONENT: button-primary -->
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">PLAY 7EVEN</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- GLOBAL FOOTER -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+<!-- Brand Column -->
+<div class="md:col-span-5 flex flex-col gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY PENGPLAY</span>
+</div>
+<p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+              SEVEN STEPS. SEVEN MINES. Official game website, ruleset, and player guide for 7EVEN by pengplay.
+            </p>
+<div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-md">pengplay.dev</span>
+</a>
+<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://discord.com" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-md">Discord Community</span>
+</a>
+</div>
+</div>
+<!-- Navigation Column -->
+<div class="md:col-span-4 flex flex-col gap-gutter-sm">
+<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Navigation</h2>
+<ul class="flex flex-col gap-gutter-xs">
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
+</ul>
+</div>
+<!-- Legal Column -->
+<div class="md:col-span-3 flex flex-col gap-gutter-sm">
+<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Legal</h2>
+<ul class="flex flex-col gap-gutter-xs">
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
+</ul>
+</div>
+</div>
+<div class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            © 2026 pengplay. All rights reserved. Peng Coins hold no real-world monetary value.
+          </p>
+<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec 2026</span>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggleBtn && drawer) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+</body></html>

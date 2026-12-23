@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>7EVEN by pengplay — Official Game Website &amp; Player Guide</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/></head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+<div class="min-h-[1024px] flex flex-col bg-surface">
+<!-- GLOBAL NAVIGATION SHELL -->
+<header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+<!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
+<a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm" href="index.html">
+<svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
+<rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
+<path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
+<path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
+</svg>
+<div class="flex items-baseline gap-gutter-xs">
+<span class="font-display text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">7EVEN</span>
+<span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by pengplay</span>
+</div>
+</a>
+<!-- Desktop Primary Nav -->
+<nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+<a aria-current="page" class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary" href="index.html">
+<span data-design-text-token="label-lg">Overview</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="how-to-play.html">
+<span data-design-text-token="label-lg">How to Play</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="game-rules.html">
+<span data-design-text-token="label-lg">Game Rules</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="peng-coins.html">
+<span data-design-text-token="label-lg">Peng Coins</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="leaderboards.html">
+<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+</a>
+<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="faq.html">
+<span data-design-text-token="label-lg">FAQ</span>
+</a>
+</nav>
+<!-- Global Actions -->
+<div class="flex items-center gap-gutter-sm shrink-0">
+<!-- COMPONENT: button-primary -->
+<a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">Play 7EVEN</span>
+</a>
+<!-- Mobile Nav Toggle -->
+<!-- COMPONENT: button-icon -->
+<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+</div>
+</div>
+<!-- Responsive Mobile Navigation Drawer -->
+<div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg" hidden="" id="mobile-nav-drawer">
+<nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+<a aria-current="page" class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary" href="index.html">
+<span data-design-text-token="label-lg">Overview</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="how-to-play.html">
+<span data-design-text-token="label-lg">How to Play</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="game-rules.html">
+<span data-design-text-token="label-lg">Game Rules</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="peng-coins.html">
+<span data-design-text-token="label-lg">Peng Coins</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="leaderboards.html">
+<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+</a>
+<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="faq.html">
+<span data-design-text-token="label-lg">FAQ</span>
+</a>
+</nav>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="flex-1" id="overview">
+<!-- HERO SECTION -->
+<section class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<!-- Hero Copy -->
+<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Discord Activity · Official Guide</span>
+</div>
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              SEVEN STEPS.<div><span class="italic text-primary">SEVEN MINES.</span>
+</div></h1>
+<p class="font-body text-body-lg text-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
+              “Every tile is a decision. Every step brings you closer to a bigger reward.”
+            </p>
+<p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              7EVEN is an independent risk-and-strategy game by pengplay, played directly inside Discord. Navigate seven sequential columns, avoid the single hidden mine in each step, and choose when to cash out—or press on to the seventh column.
+            </p>
+<div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+<!-- COMPONENT: button-with-icon -->
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">sports_esports</span>
+<span data-design-text-token="label-lg">Play 7EVEN</span>
+</a>
+<!-- COMPONENT: button-secondary -->
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="how-to-play.html">
+<span data-design-text-token="label-lg">How to Play</span>
+</a>
+<a class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change" href="game-rules.html">
+<span data-design-text-token="label-lg">Read Game Rules</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Hero Emblem / Architectural Brand Showcase -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-mono text-mono-sm text-on-surface-variant uppercase" data-design-text-token="mono-sm">Round Anatomy</span>
+</div>
+<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">7 COLUMNS</span>
+</div>
+<div class="grid grid-cols-3 gap-gutter-md">
+<div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+<span class="font-display text-headline-md italic text-primary tabular-nums" data-design-text-token="headline-md">7</span>
+<span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Steps across the board</span>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+<span class="font-display text-headline-md italic text-secondary tabular-nums" data-design-text-token="headline-md">1</span>
+<span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Hidden mine per column</span>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+<span class="font-display text-headline-md italic text-on-surface tabular-nums" data-design-text-token="headline-md">×12</span>
+<span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Peak Hard multiplier</span>
+</div>
+</div>
+<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+                Every column contains exactly one hidden mine. Uncover a safe diamond tile to advance; uncover the mine and the round ends immediately.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SEVEN-COLUMN MINEFIELD VISUALIZATION -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+<div class="flex flex-col gap-gutter-sm max-w-prose">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">The Minefield</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Seven columns. <span class="italic text-primary">One mine per step.</span>
+</h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Preview how column density shifts across Easy, Medium, and Hard. Select a difficulty below to inspect the seven-column layout.
+              </p>
+</div>
+<!-- Difficulty Switcher for Diagram -->
+<div aria-label="Minefield difficulty preview" class="inline-flex items-center p-gutter-xs rounded bg-surface-container border border-outline-variant gap-gutter-xs self-start md:self-auto" role="tablist">
+<button aria-selected="true" class="px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change" data-diff-btn="easy" role="tab" type="button">
+<span data-design-text-token="label-md">Easy (5 tiles)</span>
+</button>
+<button aria-selected="false" class="px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-diff-btn="medium" role="tab" type="button">
+<span data-design-text-token="label-md">Medium (4 tiles)</span>
+</button>
+<button aria-selected="false" class="px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-diff-btn="hard" role="tab" type="button">
+<span data-design-text-token="label-md">Hard (3 tiles)</span>
+</button>
+</div>
+</div>
+<!-- Interactive-looking 7-Column Board Diagram -->
+<div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+<div class="flex items-center gap-gutter-md">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md" id="board-diff-label">Easy Mode · 4 Safe, 1 Mine</span>
+<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm" id="board-prob-badge">80% SAFE / STEP</span>
+</div>
+<div class="flex items-center gap-gutter-lg text-body-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-gutter-xs">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span data-design-text-token="body-sm">Cleared Safe</span>
+</span>
+<span class="inline-flex items-center gap-gutter-xs">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rounded-sm border border-primary bg-surface-container-highest"></span>
+<span data-design-text-token="body-sm">Active Column</span>
+</span>
+<span class="inline-flex items-center gap-gutter-xs">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rounded-sm bg-surface-container-high border border-outline-variant"></span>
+<span data-design-text-token="body-sm">Unrevealed</span>
+</span>
+</div>
+</div>
+<!-- 7 Columns Grid (scrolls cleanly on narrow mobile if needed, fits full 7 cols on tablet/desktop) -->
+<div class="overflow-x-auto pb-gutter-xs">
+<div class="grid grid-cols-7 gap-gutter-sm md:gap-gutter-md min-w-[600px]" id="minefield-grid"><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-secondary border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 1</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Cleared safe tile" class="h-12 rounded-sm border border-primary bg-secondary-container flex items-center justify-center"><span class="inline-block w-3 h-3 rotate-45 bg-primary"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-secondary border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 2</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Cleared safe tile" class="h-12 rounded-sm border border-primary bg-secondary-container flex items-center justify-center"><span class="inline-block w-3 h-3 rotate-45 bg-primary"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-secondary border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 3</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Cleared safe tile" class="h-12 rounded-sm border border-primary bg-secondary-container flex items-center justify-center"><span class="inline-block w-3 h-3 rotate-45 bg-primary"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-primary border-primary bg-surface-container-highest font-mono text-mono-sm tabular-nums">STEP 4</div><div aria-label="Active column tile" class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center"><span class="inline-block w-2 h-2 rotate-45 border border-primary"></span></div><div aria-label="Active column tile" class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center"><span class="inline-block w-2 h-2 rotate-45 border border-primary"></span></div><div aria-label="Active column tile" class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center"><span class="inline-block w-2 h-2 rotate-45 border border-primary"></span></div><div aria-label="Active column tile" class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center"><span class="inline-block w-2 h-2 rotate-45 border border-primary"></span></div><div aria-label="Active column tile" class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center"><span class="inline-block w-2 h-2 rotate-45 border border-primary"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-outline border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 5</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-outline border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 6</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div><div class="flex flex-col gap-gutter-xs"><div class="text-center py-gutter-xs rounded-sm border text-outline border-outline-variant bg-surface-container-low font-mono text-mono-sm tabular-nums">STEP 7</div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div><div aria-label="Unrevealed tile" class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70"><span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span></div></div></div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs border-t border-outline-variant">
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Column 1–3 cleared in this example. At Column 4, you may cash out your current eligible payout or select a tile to continue.
+              </p>
+<span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md" id="board-max-mult">MAX MULTIPLIER: ×7</span>
+</div>
+</div>
+</div>
+</section>
+<!-- THREE DIFFICULTY SETTINGS -->
+<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex flex-col gap-gutter-sm max-w-prose">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Difficulty Settings</span>
+</div>
+<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Choose your risk before the first step.
+            </h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every difficulty spans seven columns with one hidden mine per column. Fewer tiles per column raise both the risk per step and the maximum multiplier.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- EASY CARD -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="flex flex-col gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+<div>
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">EASY</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Measured progression</p>
+</div>
+<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">×7 MAX</span>
+</header>
+<dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Columns</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">7</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Tiles per column</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">5</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tiles / Mines</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">4 safe · 1 mine</dd>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tile probability</dt>
+<dd class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">80%</dd>
+</div>
+</dl>
+</div>
+<div aria-hidden="true" class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-1/3 bg-secondary"></div>
+</div>
+</article>
+<!-- MEDIUM CARD -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="flex flex-col gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+<div>
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">MEDIUM</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Balanced risk &amp; reward</p>
+</div>
+<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-secondary-container text-on-secondary-container font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">×9 MAX</span>
+</header>
+<dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Columns</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">7</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Tiles per column</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">4</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tiles / Mines</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">3 safe · 1 mine</dd>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tile probability</dt>
+<dd class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">75%</dd>
+</div>
+</dl>
+</div>
+<div aria-hidden="true" class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-2/3 bg-primary-container"></div>
+</div>
+</article>
+<!-- HARD CARD -->
+<!-- COMPONENT: card-elevated -->
+<article class="h-full bg-surface-container border border-primary/50 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="flex flex-col gap-gutter-md">
+<header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+<div>
+<h3 class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">HARD</h3>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">High-stakes precision</p>
+</div>
+<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-primary/15 text-primary border border-primary/40 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">×12 MAX</span>
+</header>
+<dl class="flex flex-col gap-gutter-sm font-body text-body-md">
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Columns</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">7</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Tiles per column</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">3</dd>
+</div>
+<div class="flex items-center justify-between">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tiles / Mines</dt>
+<dd class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">2 safe · 1 mine</dd>
+</div>
+<div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+<dt class="text-on-surface-variant" data-design-text-token="body-md">Safe tile probability</dt>
+<dd class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">66.67%</dd>
+</div>
+</dl>
+</div>
+<div aria-hidden="true" class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full w-full bg-primary"></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- PENG COINS BRIEF + GUIDE HUB -->
+<section class="py-section-sm md:py-section-lg bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<!-- Peng Coins Intro -->
+<div class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">In-Game Economy</span>
+</div>
+<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PC</span>
+</div>
+<h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Peng Coins (PC)</h2>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Peng Coins are the virtual currency used exclusively within 7EVEN for round stakes, payouts, player-to-player transfers (with a 5% sender-paid fee), and Recovery Bonuses.
+            </p>
+<p class="font-body text-body-sm text-outline border-l-2 border-primary pl-gutter-md" data-design-text-token="body-sm">
+              Peng Coins are fictional in-game currency with no real-world monetary value and cannot be purchased, redeemed, or exchanged for real money.
+            </p>
+<div>
+<a class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change" href="peng-coins.html">
+<span data-design-text-token="label-lg">Explore Peng Coins Guide</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Complete Game Guide & Rules Links -->
+<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Complete Guide &amp; Documentation</h2>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Everything you need to understand 7EVEN—from your first round in Discord to verification and leaderboards.
+              </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+<!-- COMPONENT: card-interactive -->
+<a class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="how-to-play.html">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">How to Play</h3>
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-title-lg">arrow_outward</span>
+</header>
+<div>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Chronological beginner walkthrough from launching in Discord to cashing out.
+                  </p>
+</div>
+</a>
+<!-- COMPONENT: card-interactive -->
+<a class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="game-rules.html">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Game Rules &amp; Fair Play</h3>
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-title-lg">arrow_outward</span>
+</header>
+<div>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Complete mechanics, payout math, disconnections, and server-side verification.
+                  </p>
+</div>
+</a>
+<!-- COMPONENT: card-interactive -->
+<a class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="leaderboards.html">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Leaderboards &amp; Rewards</h3>
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-title-lg">arrow_outward</span>
+</header>
+<div>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Top Players, Risk Taker, Hall of Fame, badges, and daily community challenges.
+                  </p>
+</div>
+</a>
+<!-- COMPONENT: card-interactive -->
+<a class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="faq.html">
+<header class="flex items-center justify-between gap-gutter-sm">
+<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Frequently Asked Questions</h3>
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-title-lg">arrow_outward</span>
+</header>
+<div>
+<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Concise answers on Discord access, wallet privacy, Recovery Bonus, and rounds.
+                  </p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- GLOBAL FOOTER -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant">
+<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+<!-- Brand Column -->
+<div class="md:col-span-5 flex flex-col gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+<span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY PENGPLAY</span>
+</div>
+<p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+              SEVEN STEPS. SEVEN MINES. Official game website, ruleset, and player guide for 7EVEN by pengplay.
+            </p>
+<div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-md">pengplay.dev</span>
+</a>
+<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://discord.com" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-md">Discord Community</span>
+</a>
+</div>
+</div>
+<!-- Navigation Column -->
+<div class="md:col-span-4 flex flex-col gap-gutter-sm">
+<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Navigation</h2>
+<ul class="flex flex-col gap-gutter-xs">
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
+</ul>
+</div>
+<!-- Legal Column -->
+<div class="md:col-span-3 flex flex-col gap-gutter-sm">
+<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Legal</h2>
+<ul class="flex flex-col gap-gutter-xs">
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
+<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
+</ul>
+</div>
+</div>
+<div class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            © 2026 pengplay. All rights reserved. Peng Coins hold no real-world monetary value.
+          </p>
+<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec 2026</span>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      // Mobile navigation toggle
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggleBtn && drawer) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Interactive 7-column minefield preview
+      const configs = {
+        easy: {
+          tiles: 5,
+          label: 'Easy Mode · 4 Safe, 1 Mine',
+          prob: '80% SAFE / STEP',
+          maxMult: 'MAX MULTIPLIER: ×7',
+          clearedRows: [2, 1, 3]
+        },
+        medium: {
+          tiles: 4,
+          label: 'Medium Mode · 3 Safe, 1 Mine',
+          prob: '75% SAFE / STEP',
+          maxMult: 'MAX MULTIPLIER: ×9',
+          clearedRows: [1, 2, 0]
+        },
+        hard: {
+          tiles: 3,
+          label: 'Hard Mode · 2 Safe, 1 Mine',
+          prob: '66.67% SAFE / STEP',
+          maxMult: 'MAX MULTIPLIER: ×12',
+          clearedRows: [0, 2, 1]
+        }
+      };
+
+      const gridEl = document.getElementById('minefield-grid');
+      const diffLabelEl = document.getElementById('board-diff-label');
+      const probBadgeEl = document.getElementById('board-prob-badge');
+      const maxMultEl = document.getElementById('board-max-mult');
+      const tabBtns = document.querySelectorAll('[data-diff-btn]');
+
+      function renderMinefield(mode) {
+        const cfg = configs[mode] || configs.easy;
+        if (diffLabelEl) diffLabelEl.textContent = cfg.label;
+        if (probBadgeEl) probBadgeEl.textContent = cfg.prob;
+        if (maxMultEl) maxMultEl.textContent = cfg.maxMult;
+        if (!gridEl) return;
+
+        let html = '';
+        for (let col = 1; col <= 7; col++) {
+          const isCleared = col <= 3;
+          const isActive = col === 4;
+          const headerClass = isActive
+            ? 'text-primary border-primary bg-surface-container-highest'
+            : isCleared
+              ? 'text-secondary border-outline-variant bg-surface-container-low'
+              : 'text-outline border-outline-variant bg-surface-container-low';
+
+          html += '<div class="flex flex-col gap-gutter-xs">';
+          html += '<div class="text-center py-gutter-xs rounded-sm border ' + headerClass + ' font-mono text-mono-sm tabular-nums">STEP ' + col + '</div>';
+
+          for (let row = 0; row < cfg.tiles; row++) {
+            const isChosenSafe = isCleared && cfg.clearedRows[col - 1] === row;
+            if (isChosenSafe) {
+              html += '<div class="h-12 rounded-sm border border-primary bg-secondary-container flex items-center justify-center" aria-label="Cleared safe tile">';
+              html += '<span class="inline-block w-3 h-3 rotate-45 bg-primary"></span>';
+              html += '</div>';
+            } else if (isActive) {
+              html += '<div class="h-12 rounded-sm border border-primary/60 bg-surface-container-highest flex items-center justify-center" aria-label="Active column tile">';
+              html += '<span class="inline-block w-2 h-2 rotate-45 border border-primary"></span>';
+              html += '</div>';
+            } else {
+              html += '<div class="h-12 rounded-sm border border-outline-variant bg-surface-container-low flex items-center justify-center opacity-70" aria-label="Unrevealed tile">';
+              html += '<span class="inline-block w-1.5 h-1.5 rounded-full bg-outline"></span>';
+              html += '</div>';
+            }
+          }
+          html += '</div>';
+        }
+        gridEl.innerHTML = html;
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const mode = btn.getAttribute('data-diff-btn');
+          tabBtns.forEach(function (b) {
+            const active = b === btn;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            b.className = active
+              ? 'px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change'
+              : 'px-gutter-md py-gutter-xs rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+          });
+          renderMinefield(mode);
+        });
+      });
+
+      renderMinefield('easy');
+    })();
+  </script>
+</body></html>
