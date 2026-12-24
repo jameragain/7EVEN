@@ -1,16 +1,27 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Leaderboards &amp; Rewards — 7EVEN by pengplay</title>
-<link href="assets/styles.css" rel="stylesheet"/>
+<html class="scroll-smooth" lang="en">
 
-<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
-<style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Leaderboards &amp; Rewards — 7EVEN by pengplay</title>
+  <link href="assets/styles.css" rel="stylesheet" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
       display: inline-block;
       width: 1em;
       height: 1em;
@@ -21,517 +32,675 @@
       direction: ltr;
       vertical-align: middle;
     }
-    [hidden] { display: none !important; }
+
+    [hidden] {
+      display: none !important;
+    }
   </style>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/></head>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+</head>
+
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
-<div class="min-h-[1024px] flex flex-col bg-surface">
-<!-- GLOBAL NAVIGATION SHELL -->
-<header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
-<!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
-<a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm" href="index.html">
-<svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
-<rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
-<path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
-<path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
-</svg>
-<div class="flex items-baseline gap-gutter-xs">
-<span class="font-display text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">7EVEN</span>
-<span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by pengplay</span>
-</div>
-</a>
-<!-- Desktop Primary Nav -->
-<nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="index.html">
-<span data-design-text-token="label-lg">Overview</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="how-to-play.html">
-<span data-design-text-token="label-lg">How to Play</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="game-rules.html">
-<span data-design-text-token="label-lg">Game Rules</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="peng-coins.html">
-<span data-design-text-token="label-lg">Peng Coins</span>
-</a>
-<a aria-current="page" class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary" href="leaderboards.html">
-<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="faq.html">
-<span data-design-text-token="label-lg">FAQ</span>
-</a>
-</nav>
-<!-- Global Actions -->
-<div class="flex items-center gap-gutter-sm shrink-0">
-<!-- COMPONENT: button-primary -->
-<a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-lg">Play 7EVEN</span>
-</a>
-<!-- Mobile Nav Toggle -->
-<!-- COMPONENT: button-icon -->
-<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
-</button>
-</div>
-</div>
-<!-- Responsive Mobile Navigation Drawer -->
-<div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg" hidden="" id="mobile-nav-drawer">
-<nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="index.html">
-<span data-design-text-token="label-lg">Overview</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="how-to-play.html">
-<span data-design-text-token="label-lg">How to Play</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="game-rules.html">
-<span data-design-text-token="label-lg">Game Rules</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="peng-coins.html">
-<span data-design-text-token="label-lg">Peng Coins</span>
-</a>
-<a aria-current="page" class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary" href="leaderboards.html">
-<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="faq.html">
-<span data-design-text-token="label-lg">FAQ</span>
-</a>
-</nav>
-</div>
-</header>
-<!-- MAIN CONTENT -->
-<main class="flex-1" id="leaderboards">
-<!-- 1. HERO SECTION -->
-<section class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">THE 7EVEN HALL OF FAME</span>
-</div>
-<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance uppercase" data-design-text-token="display-lg">
+  <div class="min-h-[1024px] flex flex-col bg-surface">
+    <!-- GLOBAL NAVIGATION SHELL -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+      <div
+        class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
+        <a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm"
+          href="index.html">
+          <svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
+            <rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
+            <path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
+            <path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
+          </svg>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span class="font-display text-headline-sm text-on-surface tracking-tight"
+              data-design-text-token="headline-sm">7EVEN</span>
+            <span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by
+              pengplay</span>
+          </div>
+        </a>
+        <!-- Desktop Primary Nav -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="index.html">
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="how-to-play.html">
+            <span data-design-text-token="label-lg">How to Play</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="game-rules.html">
+            <span data-design-text-token="label-lg">Game Rules</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="peng-coins.html">
+            <span data-design-text-token="label-lg">Peng Coins</span>
+          </a>
+          <a aria-current="page"
+            class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary"
+            href="leaderboards.html">
+            <span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="faq.html">
+            <span data-design-text-token="label-lg">FAQ</span>
+          </a>
+        </nav>
+        <!-- Global Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+            href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+            <span data-design-text-token="label-lg">Play 7EVEN</span>
+          </a>
+          <!-- Mobile Nav Toggle -->
+          <!-- COMPONENT: button-icon -->
+          <button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            data-component-id="button-icon" data-component-type="button" data-component-variant="icon"
+            id="mobile-menu-toggle" type="button">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Responsive Mobile Navigation Drawer -->
+      <div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg"
+        hidden="" id="mobile-nav-drawer">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="index.html">
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="how-to-play.html">
+            <span data-design-text-token="label-lg">How to Play</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="game-rules.html">
+            <span data-design-text-token="label-lg">Game Rules</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="peng-coins.html">
+            <span data-design-text-token="label-lg">Peng Coins</span>
+          </a>
+          <a aria-current="page"
+            class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary"
+            href="leaderboards.html">
+            <span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="faq.html">
+            <span data-design-text-token="label-lg">FAQ</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <!-- MAIN CONTENT -->
+    <main class="flex-1" id="leaderboards">
+      <!-- 1. HERO SECTION -->
+      <section
+        class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">THE 7EVEN HALL OF FAME</span>
+            </div>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance uppercase"
+              data-design-text-token="display-lg">
               Play your game. <span class="italic text-primary">Make your mark.</span>
-</h1>
-<p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty"
+              data-design-text-token="body-lg">
               Every session leaves a mark. Build your fortune, earn recognition and climb the ranks of 7EVEN.
             </p>
-</div>
-<!-- Subtle Gold Leaderboard-Inspired Visual -->
-<div class="lg:col-span-5">
-<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
-<div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
-<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Standing Tiers</span>
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">RANK PREVIEW</span>
-</div>
-<div class="flex flex-col gap-gutter-sm">
-<div class="bg-surface-container-low border border-primary/60 rounded p-gutter-md flex items-center justify-between gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">#01</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">First Chair</span>
-</div>
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">GOLD TIER</span>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-secondary"></span>
-<span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">#02</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Second Chair</span>
-</div>
-<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">CHAMPAGNE</span>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-outline"></span>
-<span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">#03</span>
-<span class="font-title text-title-md text-on-surface-variant" data-design-text-token="title-md">Third Chair</span>
-</div>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">CONTENDER</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 2. RICHEST PLAYERS (MOST PROMINENT) -->
-<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">Primary Leaderboard</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+          </div>
+          <!-- Subtle Gold Leaderboard-Inspired Visual -->
+          <div class="lg:col-span-5">
+            <div
+              class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+                <span class="font-label text-label-md text-secondary uppercase tracking-wider"
+                  data-design-text-token="label-md">Standing Tiers</span>
+                <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">RANK PREVIEW</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div
+                  class="bg-surface-container-low border border-primary/60 rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+                    <span class="font-mono text-mono-md text-primary tabular-nums"
+                      data-design-text-token="mono-md">#01</span>
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">First
+                      Chair</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">GOLD TIER</span>
+                </div>
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-secondary"></span>
+                    <span class="font-mono text-mono-md text-secondary tabular-nums"
+                      data-design-text-token="mono-md">#02</span>
+                    <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Second
+                      Chair</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">CHAMPAGNE</span>
+                </div>
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-outline"></span>
+                    <span class="font-mono text-mono-md text-on-surface-variant tabular-nums"
+                      data-design-text-token="mono-md">#03</span>
+                    <span class="font-title text-title-md text-on-surface-variant"
+                      data-design-text-token="title-md">Third Chair</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">CONTENDER</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 2. RICHEST PLAYERS (MOST PROMINENT) -->
+      <section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <div class="inline-flex items-center gap-gutter-sm">
+                <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+                <span class="font-mono text-mono-sm text-primary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">Primary Leaderboard</span>
+              </div>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+                data-design-text-token="display-md">
                 Richest Players
               </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                The Richest Players leaderboard ranks participants strictly by their current Peng Coin (PC) wallet balances. Because balances update continuously through gameplay outcomes and player-to-player transfers, standings shift dynamically.
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                The Richest Players leaderboard ranks participants strictly by their current Peng Coin (PC) wallet
+                balances. Because balances update continuously through gameplay outcomes and player-to-player transfers,
+                standings shift dynamically.
               </p>
-</div>
-<span class="px-gutter-md py-gutter-xs rounded bg-primary/15 border border-primary/40 font-mono text-mono-sm text-primary self-start md:self-end shrink-0" data-design-text-token="mono-sm">ILLUSTRATIVE DESIGN EXAMPLE</span>
-</div>
-<!-- COMPONENT: table-standard -->
-<div class="w-full overflow-x-auto bg-surface-container border border-primary/40 rounded-md" data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="border-b border-outline-variant bg-surface-container-high">
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Rank</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Player Display Name</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider text-right" scope="col">
-<span data-design-text-token="label-md">Illustrative PC Balance</span>
-</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-outline-variant">
-<tr class="bg-primary/10 hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums">
-<span data-design-text-token="mono-md">#1</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Vedian Reads</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
-<span data-design-text-token="mono-md">14,800 PC</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums">
-<span data-design-text-token="mono-md">#2</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Kay7111</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums text-right">
-<span data-design-text-token="mono-md">11,250 PC</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums">
-<span data-design-text-token="mono-md">#3</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Taylise</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums text-right">
-<span data-design-text-token="mono-md">9,400 PC</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">#4</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
-<span data-design-text-token="body-md">shesaidLJ</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums text-right">
-<span data-design-text-token="mono-md">6,120 PC</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">#5</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
-<span data-design-text-token="body-md">Captain Shaphit</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums text-right">
-<span data-design-text-token="mono-md">4,890 PC</span>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-<!-- 3. TOP PLAYERS & 4. RISK TAKER -->
-<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
-<!-- 3. Top Players -->
-<article class="lg:col-span-6 bg-surface-container border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
-<div class="flex flex-col gap-gutter-sm">
-<div class="flex items-center justify-between gap-gutter-sm">
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Performance Ranking</span>
-<span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">FORMULA PENDING CONFIRMATION</span>
-</div>
-<h2 class="font-display text-headline-lg text-on-surface" data-design-text-token="headline-lg">Top Players</h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Top Players recognises overall gameplay performance across 7EVEN. The exact ranking calculation and weighting criteria are reserved for official confirmation.
+            </div>
+            <span
+              class="px-gutter-md py-gutter-xs rounded bg-primary/15 border border-primary/40 font-mono text-mono-sm text-primary self-start md:self-end shrink-0"
+              data-design-text-token="mono-sm">ILLUSTRATIVE DESIGN EXAMPLE</span>
+          </div>
+          <!-- COMPONENT: table-standard -->
+          <div class="w-full overflow-x-auto bg-surface-container border border-primary/40 rounded-md"
+            data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-high">
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Rank</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Player Display Name</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider text-right"
+                    scope="col">
+                    <span data-design-text-token="label-md">Illustrative PC Balance</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr class="bg-primary/10 hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums">
+                    <span data-design-text-token="mono-md">#1</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Vedian Reads</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">14,800 PC</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums">
+                    <span data-design-text-token="mono-md">#2</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Kay7111</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">11,250 PC</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums">
+                    <span data-design-text-token="mono-md">#3</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Taylise</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-secondary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">9,400 PC</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">#4</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                    <span data-design-text-token="body-md">shesaidLJ</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums text-right">
+                    <span data-design-text-token="mono-md">6,120 PC</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">#5</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">
+                    <span data-design-text-token="body-md">Captain Shaphit</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums text-right">
+                    <span data-design-text-token="mono-md">4,890 PC</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <!-- 3. TOP PLAYERS & 4. RISK TAKER -->
+      <section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- 3. Top Players -->
+          <article
+            class="lg:col-span-6 bg-surface-container border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">Performance Ranking</span>
+                <span
+                  class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant"
+                  data-design-text-token="mono-sm">FORMULA PENDING CONFIRMATION</span>
+              </div>
+              <h2 class="font-display text-headline-lg text-on-surface" data-design-text-token="headline-lg">Top Players
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Top Players recognises overall gameplay performance across 7EVEN. The exact ranking calculation and
+                weighting criteria are reserved for official confirmation.
               </p>
-</div>
-<!-- Ranked List Preview -->
-<div class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
-<div class="px-gutter-md py-gutter-sm flex items-center justify-between">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">#1</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">jameragain</span>
-</div>
-<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
-</div>
-<div class="px-gutter-md py-gutter-sm flex items-center justify-between">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">#2</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">BKJR</span>
-</div>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
-</div>
-<div class="px-gutter-md py-gutter-sm flex items-center justify-between">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">#3</span>
-<span class="font-title text-title-md text-on-surface-variant" data-design-text-token="title-md">Zhangjimae</span>
-</div>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
-</div>
-</div>
-</article>
-<!-- 4. Risk Taker -->
-<article class="lg:col-span-6 bg-surface-container border border-primary/50 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
-<div class="flex flex-col gap-gutter-sm">
-<div class="flex items-center justify-between gap-gutter-sm">
-<span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">High-Conviction Play</span>
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm text-primary">bolt</span>
-</div>
-<h2 class="font-display text-headline-lg text-on-surface" data-design-text-token="headline-lg">Risk Taker</h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Risk Taker recognises players who place the highest stakes and achieve the greatest tile advancements on the hardest difficulties. Simply placing a large bet is not enough—both stake size and progression matter.
+            </div>
+            <!-- Ranked List Preview -->
+            <div
+              class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-primary tabular-nums"
+                    data-design-text-token="mono-sm">#1</span>
+                  <span class="font-title text-title-md text-on-surface"
+                    data-design-text-token="title-md">jameragain</span>
+                </div>
+                <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
+              </div>
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-secondary tabular-nums"
+                    data-design-text-token="mono-sm">#2</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">BKJR</span>
+                </div>
+                <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
+              </div>
+              <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">#3</span>
+                  <span class="font-title text-title-md text-on-surface-variant"
+                    data-design-text-token="title-md">Zhangjimae</span>
+                </div>
+                <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
+              </div>
+            </div>
+          </article>
+          <!-- 4. Risk Taker -->
+          <article
+            class="lg:col-span-6 bg-surface-container border border-primary/50 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-primary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">High-Conviction Play</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm text-primary">bolt</span>
+              </div>
+              <h2 class="font-display text-headline-lg text-on-surface" data-design-text-token="headline-lg">Risk Taker
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Risk Taker recognises players who place the highest stakes and achieve the greatest tile advancements on
+                the hardest difficulties. Simply placing a large bet is not enough—both stake size and progression
+                matter.
               </p>
-</div>
-<div class="flex flex-col gap-gutter-md">
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 01</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">High-Stakes Gameplay</span>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 02</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Advanced Progression</span>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 03</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hard Difficulty</span>
-</div>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
-<div class="px-gutter-md py-gutter-sm flex items-center justify-between">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">#1</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">yrnmarky</span>
-</div>
-<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
-</div>
-<div class="px-gutter-md py-gutter-sm flex items-center justify-between">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">#2</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kay7111</span>
-</div>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
-</div>
-</div>
-</div>
-</article>
-</div>
-</section>
-<!-- 5. THE BROKEST PLAYER -->
-<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-<div class="lg:col-span-6 flex flex-col gap-gutter-md">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-secondary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Zero-Balance Honours</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </div>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 01</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">High-Stakes
+                    Gameplay</span>
+                </div>
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 02</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Advanced
+                    Progression</span>
+                </div>
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PILLAR 03</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hard
+                    Difficulty</span>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
+                <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="font-mono text-mono-sm text-primary tabular-nums"
+                      data-design-text-token="mono-sm">#1</span>
+                    <span class="font-title text-title-md text-on-surface"
+                      data-design-text-token="title-md">yrnmarky</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-secondary"
+                    data-design-text-token="mono-sm">ILLUSTRATIVE</span>
+                </div>
+                <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="font-mono text-mono-sm text-secondary tabular-nums"
+                      data-design-text-token="mono-sm">#2</span>
+                    <span class="font-title text-title-md text-on-surface"
+                      data-design-text-token="title-md">Kay7111</span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- 5. THE BROKEST PLAYER -->
+      <section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-secondary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Zero-Balance Honours</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               The Brokest Player
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-              Every minefield has its casualties. The Brokest Player category identifies the participant holding the lowest current PC wallet balance—a lighthearted nod to anyone who pushed their luck one column too far.
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every minefield has its casualties. The Brokest Player category identifies the participant holding the
+              lowest current PC wallet balance—a lighthearted nod to anyone who pushed their luck one column too far.
             </p>
-<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Automatic Inclusion &amp; Wallet Privacy</span>
-<p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
-                All players are automatically included in this category and cannot opt out of appearing on the list. However, you can conceal your actual wallet balance—when concealed, only your display name and ranking are shown without exposing the exact amount.
+            <div
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Automatic
+                Inclusion &amp; Wallet Privacy</span>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                All players are automatically included in this category and cannot opt out of appearing on the list.
+                However, you can conceal your actual wallet balance—when concealed, only your display name and ranking
+                are shown without exposing the exact amount.
               </p>
-</div>
-</div>
-<!-- Illustrative Privacy Preview -->
-<div class="lg:col-span-6">
-<div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
-<div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
-<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Privacy Display Example</span>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE EXAMPLE</span>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">#1</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">shesaidLJ</span>
-</div>
-<div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant">
-<span aria-hidden="true" class="material-symbols-outlined text-title-md text-secondary">visibility_off</span>
-<span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Balance Concealed</span>
-</div>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
-<div class="flex items-center gap-gutter-md">
-<span class="font-mono text-mono-md text-outline tabular-nums" data-design-text-token="mono-md">#2</span>
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Captain Shaphit</span>
-</div>
-<span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">15 PC</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 6. ACHIEVEMENTS & BADGES -->
-<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
-<div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
-<div class="flex flex-col gap-gutter-md max-w-prose">
-<div class="flex flex-wrap items-center gap-gutter-sm">
-<span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="mono-sm">NOT AVAILABLE</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </div>
+          </div>
+          <!-- Illustrative Privacy Preview -->
+          <div class="lg:col-span-6">
+            <div
+              class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+                <span class="font-label text-label-md text-secondary uppercase tracking-wider"
+                  data-design-text-token="label-md">Privacy Display Example</span>
+                <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">ILLUSTRATIVE
+                  EXAMPLE</span>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-md text-secondary tabular-nums"
+                    data-design-text-token="mono-md">#1</span>
+                  <span class="font-title text-title-md text-on-surface"
+                    data-design-text-token="title-md">shesaidLJ</span>
+                </div>
+                <div
+                  class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container border border-outline-variant">
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-title-md text-secondary">visibility_off</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Balance
+                    Concealed</span>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-mono text-mono-md text-outline tabular-nums"
+                    data-design-text-token="mono-md">#2</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Captain
+                    Shaphit</span>
+                </div>
+                <span class="font-mono text-mono-md text-on-surface-variant tabular-nums"
+                  data-design-text-token="mono-md">15 PC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6. ACHIEVEMENTS & BADGES -->
+      <section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div
+            class="bg-surface-container border border-outline-variant rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span
+                  class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant uppercase tracking-wider"
+                  data-design-text-token="mono-sm">NOT AVAILABLE</span>
+              </div>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+                data-design-text-token="display-md">
                 Achievements &amp; Badges
               </h2>
-<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
-                Achievements and collectible badges are not currently available in 7EVEN. For now, players can focus on climbing the leaderboards and building their Peng Coin balances.
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Achievements and collectible badges are not currently available in 7EVEN. For now, players can focus on
+                climbing the leaderboards and building their Peng Coin balances.
               </p>
-</div>
-<div class="w-16 h-16 rounded-md bg-surface-container-lowest border border-outline-variant flex items-center justify-center shrink-0">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-md text-outline">workspace_premium</span>
-</div>
-</div>
-</div>
-</section>
-<!-- 7. HALL OF FAME & 8. DAILY & COMMUNITY CHALLENGES -->
-<section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
-<!-- 7. Hall of Fame (Prestigious Gold Framing) -->
-<article class="lg:col-span-7 bg-surface-container border border-primary/60 rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
-<div class="flex flex-col gap-gutter-md">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">PERMANENT DISTINCTION</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </div>
+            <div
+              class="w-16 h-16 rounded-md bg-surface-container-lowest border border-outline-variant flex items-center justify-center shrink-0">
+              <span aria-hidden="true"
+                class="material-symbols-outlined text-headline-md text-outline">workspace_premium</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 7. HALL OF FAME & 8. DAILY & COMMUNITY CHALLENGES -->
+      <section class="py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- 7. Hall of Fame (Prestigious Gold Framing) -->
+          <article
+            class="lg:col-span-7 bg-surface-container border border-primary/60 rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="inline-flex items-center gap-gutter-sm">
+                <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+                <span class="font-mono text-mono-sm text-primary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">PERMANENT DISTINCTION</span>
+              </div>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+                data-design-text-token="display-md">
                 Hall of Fame
               </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Reserved for exceptional players, outstanding accomplishments, and memorable gameplay milestones across 7EVEN history.
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Reserved for exceptional players, outstanding accomplishments, and memorable gameplay milestones across
+                7EVEN history.
               </p>
-</div>
-<div class="bg-surface-container-lowest border border-primary/30 rounded-md p-gutter-lg flex items-center gap-gutter-md">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-md text-primary shrink-0">emoji_events</span>
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Inaugural Records Pending</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
-                  Official Hall of Fame inductees and verified records will be enshrined here as milestones are officially ratified.
+            </div>
+            <div
+              class="bg-surface-container-lowest border border-primary/30 rounded-md p-gutter-lg flex items-center gap-gutter-md">
+              <span aria-hidden="true"
+                class="material-symbols-outlined text-headline-md text-primary shrink-0">emoji_events</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Inaugural
+                  Records Pending</span>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Official Hall of Fame inductees and verified records will be enshrined here as milestones are
+                  officially ratified.
                 </p>
-</div>
-</div>
-</article>
-<!-- 8. Daily & Community Challenges -->
-<article class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
-<div class="flex flex-col gap-gutter-md">
-<div class="flex items-center justify-between gap-gutter-sm">
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">WHERE SUPPORTED</span>
-<span class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">PLANNED / SEASONAL</span>
-</div>
-<h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              </div>
+            </div>
+          </article>
+          <!-- 8. Daily & Community Challenges -->
+          <article
+            class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">WHERE SUPPORTED</span>
+                <span
+                  class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface-variant"
+                  data-design-text-token="mono-sm">PLANNED / SEASONAL</span>
+              </div>
+              <h2 class="font-headline text-headline-lg text-on-surface text-balance"
+                data-design-text-token="headline-lg">
                 Daily &amp; Community Challenges
               </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Recurring objectives and community competitions designed to encourage players to explore different difficulties, reach milestones, and participate in server-wide events where supported.
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Recurring objectives and community competitions designed to encourage players to explore different
+                difficulties, reach milestones, and participate in server-wide events where supported.
               </p>
-</div>
-<div class="pt-gutter-md border-t border-outline-variant">
-<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
-                Specific challenge schedules, reward structures, and event availability will be announced when activated.
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant">
+              <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+                Specific challenge schedules, reward structures, and event availability will be announced when
+                activated.
               </p>
-</div>
-</article>
-</div>
-</section>
-<!-- 9. FINAL CALL TO ACTION -->
-<section class="py-section-sm md:py-section-lg bg-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
-<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">YOUR NAME COULD BE NEXT.</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance uppercase" data-design-text-token="display-md">
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- 9. FINAL CALL TO ACTION -->
+      <section class="py-section-sm md:py-section-lg bg-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div
+            class="bg-surface-container border border-primary/40 rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <div class="inline-flex items-center gap-gutter-sm">
+                <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+                <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">YOUR NAME COULD BE NEXT.</span>
+              </div>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance uppercase"
+                data-design-text-token="display-md">
                 The ranks are waiting.
               </h2>
-<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
                 Build your balance. Take your chances. Make your mark.
               </p>
-</div>
-<div class="shrink-0">
-<!-- COMPONENT: button-primary -->
-<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-lg">PLAY 7EVEN</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- GLOBAL FOOTER -->
-<footer class="bg-surface-container-lowest border-t border-outline-variant">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
-<!-- Brand Column -->
-<div class="md:col-span-5 flex flex-col gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY PENGPLAY</span>
-</div>
-<p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+            </div>
+            <div class="shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+                href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-lg">PLAY 7EVEN</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- GLOBAL FOOTER -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <!-- Brand Column -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+              <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY
+                PENGPLAY</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
               SEVEN STEPS. SEVEN MINES. Official game website, ruleset, and player guide for 7EVEN by pengplay.
             </p>
-<div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
-<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-md">pengplay.dev</span>
-</a>
-<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://discord.com" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-md">Discord Community</span>
-</a>
-</div>
-</div>
-<!-- Navigation Column -->
-<div class="md:col-span-4 flex flex-col gap-gutter-sm">
-<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Navigation</h2>
-<ul class="flex flex-col gap-gutter-xs">
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
-</ul>
-</div>
-<!-- Legal Column -->
-<div class="md:col-span-3 flex flex-col gap-gutter-sm">
-<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Legal</h2>
-<ul class="flex flex-col gap-gutter-xs">
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
-</ul>
-</div>
-</div>
-<div class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
-<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+              <a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change"
+                href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-md">pengplay.dev</span>
+              </a>
+              <a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change"
+                href="https://discord.com" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-md">Discord Community</span>
+              </a>
+            </div>
+          </div>
+          <!-- Navigation Column -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h2 class="font-label text-label-md text-outline uppercase tracking-wider"
+              data-design-text-token="label-md">Navigation</h2>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
+            </ul>
+          </div>
+          <!-- Legal Column -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h2 class="font-label text-label-md text-outline uppercase tracking-wider"
+              data-design-text-token="label-md">Legal</h2>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
             © 2026 pengplay. All rights reserved. Peng Coins hold no real-world monetary value.
           </p>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec 2026</span>
-</div>
-</div>
-</footer>
-</div>
-<script>
+          <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec
+            2026</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
     (function () {
       const toggleBtn = document.getElementById('mobile-menu-toggle');
       const drawer = document.getElementById('mobile-nav-drawer');
@@ -549,4 +718,6 @@
       }
     })();
   </script>
-</body></html>
+</body>
+
+</html>

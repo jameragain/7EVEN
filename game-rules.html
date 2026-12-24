@@ -1,16 +1,27 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Game Rules — 7EVEN by pengplay</title>
-<link href="assets/styles.css" rel="stylesheet"/>
+<html class="scroll-smooth" lang="en">
 
-<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
-<style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Game Rules — 7EVEN by pengplay</title>
+  <link href="assets/styles.css" rel="stylesheet" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:ital,wght@0,600;0,700;0,800;1,700;1,800&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
       display: inline-block;
       width: 1em;
       height: 1em;
@@ -21,696 +32,891 @@
       direction: ltr;
       vertical-align: middle;
     }
-    [hidden] { display: none !important; }
+
+    [hidden] {
+      display: none !important;
+    }
   </style>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/></head>
+  <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+</head>
+
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
-<div class="min-h-[1024px] flex flex-col bg-surface">
-<!-- GLOBAL NAVIGATION SHELL -->
-<header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
-<!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
-<a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm" href="index.html">
-<svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
-<rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
-<path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
-<path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
-</svg>
-<div class="flex items-baseline gap-gutter-xs">
-<span class="font-display text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">7EVEN</span>
-<span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by pengplay</span>
-</div>
-</a>
-<!-- Desktop Primary Nav -->
-<nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="index.html">
-<span data-design-text-token="label-lg">Overview</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="how-to-play.html">
-<span data-design-text-token="label-lg">How to Play</span>
-</a>
-<a aria-current="page" class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary" href="game-rules.html">
-<span data-design-text-token="label-lg">Game Rules</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="peng-coins.html">
-<span data-design-text-token="label-lg">Peng Coins</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="leaderboards.html">
-<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
-</a>
-<a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface" href="faq.html">
-<span data-design-text-token="label-lg">FAQ</span>
-</a>
-</nav>
-<!-- Global Actions -->
-<div class="flex items-center gap-gutter-sm shrink-0">
-<!-- COMPONENT: button-primary -->
-<a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-lg">Play 7EVEN</span>
-</a>
-<!-- Mobile Nav Toggle -->
-<!-- COMPONENT: button-icon -->
-<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
-</button>
-</div>
-</div>
-<!-- Responsive Mobile Navigation Drawer -->
-<div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg" hidden="" id="mobile-nav-drawer">
-<nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="index.html">
-<span data-design-text-token="label-lg">Overview</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="how-to-play.html">
-<span data-design-text-token="label-lg">How to Play</span>
-</a>
-<a aria-current="page" class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary" href="game-rules.html">
-<span data-design-text-token="label-lg">Game Rules</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="peng-coins.html">
-<span data-design-text-token="label-lg">Peng Coins</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="leaderboards.html">
-<span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
-</a>
-<a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface" href="faq.html">
-<span data-design-text-token="label-lg">FAQ</span>
-</a>
-</nav>
-</div>
-</header>
-<!-- MAIN CONTENT -->
-<main class="flex-1" id="game-rules">
-<!-- 1. HERO SECTION -->
-<section class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">THE OFFICIAL RULEBOOK</span>
-</div>
-<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+  <div class="min-h-[1024px] flex flex-col bg-surface">
+    <!-- GLOBAL NAVIGATION SHELL -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+      <div
+        class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark: Stylised Gold 7 + Diamond + 7EVEN Wordmark -->
+        <a class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm"
+          href="index.html">
+          <svg aria-hidden="true" class="shrink-0" fill="none" height="32" viewbox="0 0 32 32" width="32">
+            <rect fill="#1F1B13" height="30" rx="6" stroke="#4D4635" stroke-width="1" width="30" x="1" y="1"></rect>
+            <path d="M9 9H22L14.5 24H11L17.5 11.5H9V9Z" fill="#F2CA50"></path>
+            <path d="M22.5 17.5L25.5 20.5L22.5 23.5L19.5 20.5L22.5 17.5Z" fill="#D4AF37"></path>
+          </svg>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span class="font-display text-headline-sm text-on-surface tracking-tight"
+              data-design-text-token="headline-sm">7EVEN</span>
+            <span class="font-label text-label-sm text-outline hidden sm:inline" data-design-text-token="label-sm">by
+              pengplay</span>
+          </div>
+        </a>
+        <!-- Desktop Primary Nav -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="index.html">
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="how-to-play.html">
+            <span data-design-text-token="label-lg">How to Play</span>
+          </a>
+          <a aria-current="page"
+            class="font-label text-label-lg py-1 transition-colors duration-state-change text-primary border-b-2 border-primary"
+            href="game-rules.html">
+            <span data-design-text-token="label-lg">Game Rules</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="peng-coins.html">
+            <span data-design-text-token="label-lg">Peng Coins</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="leaderboards.html">
+            <span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+          </a>
+          <a class="font-label text-label-lg py-1 transition-colors duration-state-change text-on-surface-variant hover:text-on-surface"
+            href="faq.html">
+            <span data-design-text-token="label-lg">FAQ</span>
+          </a>
+        </nav>
+        <!-- Global Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md md:px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+            href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+            <span data-design-text-token="label-lg">Play 7EVEN</span>
+          </a>
+          <!-- Mobile Nav Toggle -->
+          <!-- COMPONENT: button-icon -->
+          <button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Open navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+            data-component-id="button-icon" data-component-type="button" data-component-variant="icon"
+            id="mobile-menu-toggle" type="button">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Responsive Mobile Navigation Drawer -->
+      <div class="lg:hidden bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg"
+        hidden="" id="mobile-nav-drawer">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="index.html">
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="how-to-play.html">
+            <span data-design-text-token="label-lg">How to Play</span>
+          </a>
+          <a aria-current="page"
+            class="px-gutter-md py-gutter-sm rounded font-label text-label-lg bg-surface-container text-primary"
+            href="game-rules.html">
+            <span data-design-text-token="label-lg">Game Rules</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="peng-coins.html">
+            <span data-design-text-token="label-lg">Peng Coins</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="leaderboards.html">
+            <span data-design-text-token="label-lg">Leaderboards &amp; Rewards</span>
+          </a>
+          <a class="px-gutter-md py-gutter-sm rounded font-label text-label-lg transition-colors duration-state-change text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+            href="faq.html">
+            <span data-design-text-token="label-lg">FAQ</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <!-- MAIN CONTENT -->
+    <main class="flex-1" id="game-rules">
+      <!-- 1. HERO SECTION -->
+      <section
+        class="relative border-b border-outline-variant bg-gradient-to-b from-surface-container-lowest via-surface to-surface">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">THE OFFICIAL RULEBOOK</span>
+            </div>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance"
+              data-design-text-token="display-lg">
               Know the rules. <span class="italic text-primary">Know the risks.</span>
-</h1>
-<p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
-              Every round of 7EVEN follows clear, deterministic rules. All players should review and understand how columns, mines, difficulties, and payouts operate before participating.
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty"
+              data-design-text-token="body-lg">
+              Every round of 7EVEN follows clear, deterministic rules. All players should review and understand how
+              columns, mines, difficulties, and payouts operate before participating.
             </p>
-</div>
-<!-- Compact 7-Column Minefield Visual -->
-<div class="lg:col-span-5">
-<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
-<div class="flex items-center justify-between gap-gutter-sm">
-<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">7-Column Structure</span>
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">1 MINE / COL</span>
-</div>
-<div aria-label="Compact seven-column minefield diagram" class="grid grid-cols-7 gap-gutter-xs">
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
-<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
-</div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">1</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
-<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
-</div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">2</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
-<span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
-</div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">3</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">4</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">5</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">6</span>
-</div>
-<div class="flex flex-col gap-gutter-xs items-center">
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
-<span class="font-mono text-mono-sm text-outline tabular-nums" data-design-text-token="mono-sm">7</span>
-</div>
-</div>
-<div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
-<span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">One selection per column</span>
-<span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">7 STEPS TOTAL</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- COMPACT CONTENTS MENU / ANCHOR NAVIGATION -->
-<nav aria-label="Rulebook sections" class="bg-surface-container-lowest border-b border-outline-variant">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-wrap items-center gap-gutter-sm md:gap-gutter-md">
-<span class="font-mono text-mono-sm text-outline uppercase tracking-wider mr-gutter-xs" data-design-text-token="mono-sm">Contents</span>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#fundamentals">
-<span data-design-text-token="label-md">1. Fundamentals</span>
-</a>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#difficulty-risk">
-<span data-design-text-token="label-md">2. Difficulty &amp; Risk</span>
-</a>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#round-payouts">
-<span data-design-text-token="label-md">3. Rounds &amp; Payouts</span>
-</a>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#peng-coins">
-<span data-design-text-token="label-md">4. Peng Coins</span>
-</a>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#fair-play">
-<span data-design-text-token="label-md">5. Fair Play</span>
-</a>
-<a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change" href="#sessions-results">
-<span data-design-text-token="label-md">6. Sessions &amp; Results</span>
-</a>
-</div>
-</nav>
-<!-- 2. GAME FUNDAMENTALS -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface" id="fundamentals">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 01</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+          </div>
+          <!-- Compact 7-Column Minefield Visual -->
+          <div class="lg:col-span-5">
+            <div
+              class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-secondary uppercase tracking-wider"
+                  data-design-text-token="label-md">7-Column Structure</span>
+                <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">1 MINE /
+                  COL</span>
+              </div>
+              <div aria-label="Compact seven-column minefield diagram" class="grid grid-cols-7 gap-gutter-xs">
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div
+                    class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
+                    <span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
+                  </div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">1</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <div
+                    class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
+                    <span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
+                  </div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">2</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-outline-variant"></div>
+                  <div
+                    class="w-full h-7 rounded-sm bg-primary/15 border border-primary flex items-center justify-center">
+                    <span aria-hidden="true" class="inline-block w-1.5 h-1.5 rotate-45 bg-primary"></span>
+                  </div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">3</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-high border border-primary/50"></div>
+                  <span class="font-mono text-mono-sm text-primary tabular-nums"
+                    data-design-text-token="mono-sm">4</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">5</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">6</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs items-center">
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <div class="w-full h-7 rounded-sm bg-surface-container-low border border-outline-variant"></div>
+                  <span class="font-mono text-mono-sm text-outline tabular-nums"
+                    data-design-text-token="mono-sm">7</span>
+                </div>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">One
+                  selection per column</span>
+                <span class="font-mono text-mono-sm text-secondary tabular-nums" data-design-text-token="mono-sm">7
+                  STEPS TOTAL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- COMPACT CONTENTS MENU / ANCHOR NAVIGATION -->
+      <nav aria-label="Rulebook sections" class="bg-surface-container-lowest border-b border-outline-variant">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-wrap items-center gap-gutter-sm md:gap-gutter-md">
+          <span class="font-mono text-mono-sm text-outline uppercase tracking-wider mr-gutter-xs"
+            data-design-text-token="mono-sm">Contents</span>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#fundamentals">
+            <span data-design-text-token="label-md">1. Fundamentals</span>
+          </a>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#difficulty-risk">
+            <span data-design-text-token="label-md">2. Difficulty &amp; Risk</span>
+          </a>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#round-payouts">
+            <span data-design-text-token="label-md">3. Rounds &amp; Payouts</span>
+          </a>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#peng-coins">
+            <span data-design-text-token="label-md">4. Peng Coins</span>
+          </a>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#fair-play">
+            <span data-design-text-token="label-md">5. Fair Play</span>
+          </a>
+          <a class="px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change"
+            href="#sessions-results">
+            <span data-design-text-token="label-md">6. Sessions &amp; Results</span>
+          </a>
+        </div>
+      </nav>
+      <!-- 2. GAME FUNDAMENTALS -->
+      <section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface"
+        id="fundamentals">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 01</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Game Fundamentals
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
               Six core rules govern every round played on the 7EVEN board.
             </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.1</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Seven-column structure</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.1</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                Seven-column structure</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 7EVEN is a seven-column risk-and-strategy game played sequentially from Column 1 through Column 7.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.2</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">One mine per column</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.2</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">One mine
+                per column</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 Every column contains exactly one hidden mine. All remaining tiles in that column are safe.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.3</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Single tile selection</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.3</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Single
+                tile selection</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 Players select one tile per active column. Columns cannot be skipped or revisited once cleared.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.4</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Safe progression</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.4</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Safe
+                progression</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 Uncovering a safe tile clears the current column and unlocks progression to the next column.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.5</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Mine termination</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.5</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Mine
+                termination</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 Selecting the hidden mine ends the current round immediately with no payout for that run.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE 1.6</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Cash-out option</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">RULE
+                1.6</span>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Cash-out
+                option</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 After any safe step, players may secure their eligible payout or risk advancing into the next column.
               </p>
-</article>
-</div>
-</div>
-</section>
-<!-- 3. DIFFICULTY & RISK RULES -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest" id="difficulty-risk">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 02</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- 3. DIFFICULTY & RISK RULES -->
+      <section
+        class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest"
+        id="difficulty-risk">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 02</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Difficulty &amp; Risk Rules
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-              Difficulty is chosen before a round begins and cannot be changed mid-run. Each difficulty alters the number of tiles per column, changing the probability of surviving an individual step and the maximum multiplier for clearing all seven columns.
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Difficulty is chosen before a round begins and cannot be changed mid-run. Each difficulty alters the
+              number of tiles per column, changing the probability of surviving an individual step and the maximum
+              multiplier for clearing all seven columns.
             </p>
-</div>
-<!-- COMPONENT: table-standard -->
-<div class="w-full overflow-x-auto bg-surface-container border border-outline-variant rounded-md" data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="border-b border-outline-variant bg-surface-container-high">
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Difficulty</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Tiles</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Safe Tiles</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Mines</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider" scope="col">
-<span data-design-text-token="label-md">Step Survival</span>
-</th>
-<th class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider text-right" scope="col">
-<span data-design-text-token="label-md">Maximum Multiplier</span>
-</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-outline-variant">
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Easy</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">5</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">4</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">1</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">80.00%</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
-<span data-design-text-token="mono-md">×7</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Medium</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">4</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">3</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">1</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">75.00%</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
-<span data-design-text-token="mono-md">×9</span>
-</td>
-</tr>
-<tr class="hover:bg-surface-container-high transition-colors duration-state-change">
-<td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
-<span data-design-text-token="title-md">Hard</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">3</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">2</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
-<span data-design-text-token="mono-md">1</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
-<span data-design-text-token="mono-md">66.67%</span>
-</td>
-<td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
-<span data-design-text-token="mono-md">×12</span>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-<!-- 4. ROUND & PAYOUT RULES -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface" id="round-payouts">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 03</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+          </div>
+          <!-- COMPONENT: table-standard -->
+          <div class="w-full overflow-x-auto bg-surface-container border border-outline-variant rounded-md"
+            data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-high">
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Difficulty</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Tiles</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Safe Tiles</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Mines</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider"
+                    scope="col">
+                    <span data-design-text-token="label-md">Step Survival</span>
+                  </th>
+                  <th
+                    class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant uppercase tracking-wider text-right"
+                    scope="col">
+                    <span data-design-text-token="label-md">Maximum Multiplier</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Easy</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">5</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">4</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">1</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">80.00%</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">×7</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Medium</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">4</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">3</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">1</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">75.00%</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">×9</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-md font-title text-title-md text-on-surface">
+                    <span data-design-text-token="title-md">Hard</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">3</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">2</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums">
+                    <span data-design-text-token="mono-md">1</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface tabular-nums">
+                    <span data-design-text-token="mono-md">66.67%</span>
+                  </td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-primary tabular-nums text-right">
+                    <span data-design-text-token="mono-md">×12</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <!-- 4. ROUND & PAYOUT RULES -->
+      <section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface"
+        id="round-payouts">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 03</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Round &amp; Payout Rules
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
               How a round advances from initial tile selection to either a secured payout or an uncompleted run.
             </p>
-</div>
-<!-- Visual Progression Diagram -->
-<div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
-<div class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
-<span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Round Flow Diagram</span>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">COLUMN 1 → COLUMN 7</span>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-stretch">
-<!-- Node 1: Start & Pick -->
-<div class="md:col-span-3 bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
-<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">1. ACTIVE STEP</span>
-<p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Select one tile</p>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          </div>
+          <!-- Visual Progression Diagram -->
+          <div
+            class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <span class="font-label text-label-md text-secondary uppercase tracking-wider"
+                data-design-text-token="label-md">Round Flow Diagram</span>
+              <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">COLUMN 1 → COLUMN
+                7</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-stretch">
+              <!-- Node 1: Start & Pick -->
+              <div
+                class="md:col-span-3 bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">1. ACTIVE
+                  STEP</span>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Select one tile
+                </p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                   Pick a tile in the current column (1 through 7).
                 </p>
-</div>
-<!-- Arrow -->
-<div class="hidden md:flex md:col-span-1 items-center justify-center text-primary">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm">arrow_forward</span>
-</div>
-<!-- Node 2: Branching Outcome -->
-<div class="md:col-span-4 flex flex-col gap-gutter-md">
-<div class="bg-surface-container-low border border-primary/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
-<div class="flex items-center justify-between">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">2A. SAFE SELECTION</span>
-<span aria-hidden="true" class="material-symbols-outlined text-title-md text-primary">check_circle</span>
-</div>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              </div>
+              <!-- Arrow -->
+              <div class="hidden md:flex md:col-span-1 items-center justify-center text-primary">
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm">arrow_forward</span>
+              </div>
+              <!-- Node 2: Branching Outcome -->
+              <div class="md:col-span-4 flex flex-col gap-gutter-md">
+                <div
+                  class="bg-surface-container-low border border-primary/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">2A. SAFE
+                      SELECTION</span>
+                    <span aria-hidden="true"
+                      class="material-symbols-outlined text-title-md text-primary">check_circle</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Step cleared. Eligible payout becomes available to claim or carry forward.
                   </p>
-</div>
-<div class="bg-surface-container-low border border-error/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
-<div class="flex items-center justify-between">
-<span class="font-mono text-mono-sm text-error" data-design-text-token="mono-sm">2B. MINE HIT</span>
-<span aria-hidden="true" class="material-symbols-outlined text-title-md text-error">cancel</span>
-</div>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                </div>
+                <div
+                  class="bg-surface-container-low border border-error/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-error" data-design-text-token="mono-sm">2B. MINE HIT</span>
+                    <span aria-hidden="true" class="material-symbols-outlined text-title-md text-error">cancel</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Round ends immediately as an uncompleted run.
                   </p>
-</div>
-</div>
-<!-- Arrow -->
-<div class="hidden md:flex md:col-span-1 items-center justify-center text-primary">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm">arrow_forward</span>
-</div>
-<!-- Node 3: Resolution -->
-<div class="md:col-span-3 flex flex-col gap-gutter-md">
-<div class="bg-surface-container-low border border-success/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-success" data-design-text-token="mono-sm">CASH OUT / COL 7</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                </div>
+              </div>
+              <!-- Arrow -->
+              <div class="hidden md:flex md:col-span-1 items-center justify-center text-primary">
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm">arrow_forward</span>
+              </div>
+              <!-- Node 3: Resolution -->
+              <div class="md:col-span-3 flex flex-col gap-gutter-md">
+                <div
+                  class="bg-surface-container-low border border-success/50 rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-success" data-design-text-token="mono-sm">CASH OUT / COL
+                    7</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Eligible PC payout is credited to your balance.
                   </p>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">CONTINUE</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                </div>
+                <div
+                  class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-secondary" data-design-text-token="mono-sm">CONTINUE</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Advance to the next column for a higher multiplier.
                   </p>
-</div>
-</div>
-</div>
-</div>
-<!-- Detailed Distinction Cards -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Eligible In-Game Payout</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                An eligible payout exists only after you have uncovered at least one safe tile and before you hit a mine. Choosing to cash out—or clearing Column 7—locks in that PC payout and completes the round.
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Detailed Distinction Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Eligible
+                In-Game Payout</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                An eligible payout exists only after you have uncovered at least one safe tile and before you hit a
+                mine. Choosing to cash out—or clearing Column 7—locks in that PC payout and completes the round.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Uncompleted Run</h3>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                If you advance to a new column and uncover the hidden mine, the run is uncompleted. Any uncashed progress from earlier columns in that round is forfeited and no payout is awarded.
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                Uncompleted Run</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                If you advance to a new column and uncover the hidden mine, the run is uncompleted. Any uncashed
+                progress from earlier columns in that round is forfeited and no payout is awarded.
               </p>
-</article>
-</div>
-</div>
-</section>
-<!-- 5. PENG COINS (PC) -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest" id="peng-coins">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-<div class="lg:col-span-5 flex flex-col gap-gutter-md">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 04</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- 5. PENG COINS (PC) -->
+      <section
+        class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest"
+        id="peng-coins">
+        <div
+          class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 04</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Peng Coins (PC)
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
               All gameplay entries, balances, and payouts within 7EVEN operate exclusively on Peng Coins.
             </p>
-<div class="pt-gutter-xs">
-<a class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change" href="peng-coins.html">
-<span data-design-text-token="label-lg">Read the Peng Coins Guide</span>
-<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
-</a>
-</div>
-</div>
-<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
-<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">VIRTUAL CURRENCY</span>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            <div class="pt-gutter-xs">
+              <a class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change"
+                href="peng-coins.html">
+                <span data-design-text-token="label-lg">Read the Peng Coins Guide</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+            <div
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">VIRTUAL CURRENCY</span>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 PC is the virtual in-game currency used exclusively within 7EVEN and the pengplay ecosystem.
               </p>
-</div>
-<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NOT REAL MONEY</span>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </div>
+            <div
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NOT REAL MONEY</span>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 PC is not real-world money, legal tender, or a financial instrument of any kind.
               </p>
-</div>
-<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NO CASH VALUE</span>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </div>
+            <div
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">NO CASH VALUE</span>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 PC has zero cash redemption value and cannot be exchanged or withdrawn for fiat currency.
               </p>
-</div>
-<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
-<span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PC DENOMINATION</span>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            </div>
+            <div
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">PC DENOMINATION</span>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
                 All game balances, round entries, and eligible payouts are denominated strictly in PC.
               </p>
-</div>
-</div>
-</div>
-</section>
-<!-- 6. FAIR PLAY & PLAYER CONDUCT -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface" id="fair-play">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 05</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6. FAIR PLAY & PLAYER CONDUCT -->
+      <section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface"
+        id="fair-play">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 05</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Fair Play &amp; Player Conduct
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-              Every player is expected to uphold the integrity of the game and contribute to a welcoming Discord community.
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every player is expected to uphold the integrity of the game and contribute to a welcoming Discord
+              community.
             </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<div class="inline-flex items-center gap-gutter-sm text-primary">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm">verified_user</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Fair Play</h3>
-</div>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Play 7EVEN strictly through official Discord Activity interfaces. Exploiting bugs, automating inputs, or attempting to manipulate game state is prohibited.
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <div class="inline-flex items-center gap-gutter-sm text-primary">
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm">verified_user</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Fair
+                  Play</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Play 7EVEN strictly through official Discord Activity interfaces. Exploiting bugs, automating inputs, or
+                attempting to manipulate game state is prohibited.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<div class="inline-flex items-center gap-gutter-sm text-primary">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm">balance</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Responsible Play</h3>
-</div>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Participate at your own pace and manage your virtual PC balance thoughtfully. 7EVEN is designed as a strategic risk game for entertainment.
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <div class="inline-flex items-center gap-gutter-sm text-primary">
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm">balance</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                  Responsible Play</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Participate at your own pace and manage your virtual PC balance thoughtfully. 7EVEN is designed as a
+                strategic risk game for entertainment.
               </p>
-</article>
-<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
-<div class="inline-flex items-center gap-gutter-sm text-primary">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm">groups</span>
-<h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Community Respect</h3>
-</div>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                Treat fellow players, server moderators, and community members with respect across all channels where 7EVEN sessions and results appear.
+            </article>
+            <article
+              class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <div class="inline-flex items-center gap-gutter-sm text-primary">
+                <span aria-hidden="true" class="material-symbols-outlined text-headline-sm">groups</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                  Community Respect</h3>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Treat fellow players, server moderators, and community members with respect across all channels where
+                7EVEN sessions and results appear.
               </p>
-</article>
-</div>
-</div>
-</section>
-<!-- 7. SESSIONS, DISCONNECTIONS & RESULTS -->
-<section class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest" id="sessions-results">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Section 06</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- 7. SESSIONS, DISCONNECTIONS & RESULTS -->
+      <section
+        class="scroll-mt-20 py-section-sm md:py-section-lg border-b border-outline-variant bg-surface-container-lowest"
+        id="sessions-results">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                data-design-text-token="mono-sm">Section 06</span>
+            </div>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+              data-design-text-token="display-md">
               Sessions, Disconnections &amp; Results
             </h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-              7EVEN runs as an interactive Discord Activity session. Because sessions depend on active network and Discord platform connectivity, players should ensure a stable connection during active rounds. Any specific disconnection handling or recovery rules follow confirmed official policy.
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              7EVEN runs as an interactive Discord Activity session. Because sessions depend on active network and
+              Discord platform connectivity, players should ensure a stable connection during active rounds. Any
+              specific disconnection handling or recovery rules follow confirmed official policy.
             </p>
-</div>
-<!-- Public Results Announcement System -->
-<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">PUBLIC RESULTS ANNOUNCEMENT SYSTEM</span>
-<h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">How Discord channel announcements work</h3>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">campaign</span>
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Launch Channel Broadcasts</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          </div>
+          <!-- Public Results Announcement System -->
+          <div
+            class="bg-surface-container border border-primary/40 rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-primary uppercase tracking-wider"
+                data-design-text-token="mono-sm">PUBLIC RESULTS ANNOUNCEMENT SYSTEM</span>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">How
+                Discord channel announcements work</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
+                <span aria-hidden="true"
+                  class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">campaign</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Launch
+                    Channel Broadcasts</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Completed round results may be announced publicly in the configured Discord launch channel.
                   </p>
-</div>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">admin_panel_settings</span>
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Permissions &amp; Server Settings</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
-                    Whether announcements post depends on server configuration and the bot's Discord channel permissions.
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
+                <span aria-hidden="true"
+                  class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">admin_panel_settings</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Permissions
+                    &amp; Server Settings</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Whether announcements post depends on server configuration and the bot's Discord channel
+                    permissions.
                   </p>
-</div>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">toggle_off</span>
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Manager Controls</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
+                <span aria-hidden="true"
+                  class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">toggle_off</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Manager
+                    Controls</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     Server managers can disable public result announcements at any time for their community.
                   </p>
-</div>
-</div>
-<div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
-<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">sports_esports</span>
-<div class="flex flex-col gap-gutter-xs">
-<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Independent Gameplay</span>
-<p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                </div>
+              </div>
+              <div
+                class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md h-full">
+                <span aria-hidden="true"
+                  class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5">sports_esports</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Independent
+                    Gameplay</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
                     7EVEN remains fully playable regardless of whether channel announcements are enabled or disabled.
                   </p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 8. IMPORTANT NOTICE -->
-<section class="py-section-sm border-b border-outline-variant bg-surface">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
-<aside aria-label="Important Notice" class="bg-surface-container-low border border-primary/50 rounded-md p-gutter-lg md:p-gutter-xl flex flex-col sm:flex-row items-start gap-gutter-md">
-<span aria-hidden="true" class="material-symbols-outlined text-headline-sm text-primary shrink-0">info</span>
-<div class="flex flex-col gap-gutter-xs">
-<h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Important Notice</h2>
-<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
-                7EVEN by pengplay is a virtual-currency entertainment game. It is not a real-money gambling service. Peng Coins (PC) carry no monetary value and cannot be redeemed for cash, prizes, or real-world goods.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 8. IMPORTANT NOTICE -->
+      <section class="py-section-sm border-b border-outline-variant bg-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <aside aria-label="Important Notice"
+            class="bg-surface-container-low border border-primary/50 rounded-md p-gutter-lg md:p-gutter-xl flex flex-col sm:flex-row items-start gap-gutter-md">
+            <span aria-hidden="true"
+              class="material-symbols-outlined text-headline-sm text-primary shrink-0">info</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Important
+                Notice</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                7EVEN by pengplay is a virtual-currency entertainment game. It is not a real-money gambling service.
+                Peng Coins (PC) carry no monetary value and cannot be redeemed for cash, prizes, or real-world goods.
               </p>
-</div>
-</aside>
-</div>
-</section>
-<!-- 9. FINAL CALL TO ACTION -->
-<section class="py-section-sm md:py-section-lg bg-surface-container-lowest">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
-<div class="bg-surface-container border border-primary/40 rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
-<div class="flex flex-col gap-gutter-sm max-w-prose">
-<div class="inline-flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
-<span class="font-mono text-mono-sm text-secondary uppercase tracking-wider" data-design-text-token="mono-sm">7EVEN BY PENGPLAY</span>
-</div>
-<h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+            </div>
+          </aside>
+        </div>
+      </section>
+      <!-- 9. FINAL CALL TO ACTION -->
+      <section class="py-section-sm md:py-section-lg bg-surface-container-lowest">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin">
+          <div
+            class="bg-surface-container border border-primary/40 rounded-lg p-gutter-xl md:p-section-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <div class="inline-flex items-center gap-gutter-sm">
+                <span aria-hidden="true" class="inline-block w-2 h-2 rotate-45 bg-primary"></span>
+                <span class="font-mono text-mono-sm text-secondary uppercase tracking-wider"
+                  data-design-text-token="mono-sm">7EVEN BY PENGPLAY</span>
+              </div>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance"
+                data-design-text-token="display-md">
                 Ready to put your strategy to the test?
               </h2>
-</div>
-<div class="shrink-0">
-<!-- COMPONENT: button-primary -->
-<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-lg">PLAY 7EVEN</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- GLOBAL FOOTER -->
-<footer class="bg-surface-container-lowest border-t border-outline-variant">
-<div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
-<!-- Brand Column -->
-<div class="md:col-span-5 flex flex-col gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
-<span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY PENGPLAY</span>
-</div>
-<p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
+            </div>
+            <div class="shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                data-component-id="button-primary" data-component-type="button" data-component-variant="primary"
+                href="https://discord.com/activities" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-lg">PLAY 7EVEN</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- GLOBAL FOOTER -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-page-margin py-section-sm flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <!-- Brand Column -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span aria-hidden="true" class="inline-block w-2.5 h-2.5 rotate-45 bg-primary"></span>
+              <span class="font-display text-headline-sm text-on-surface" data-design-text-token="headline-sm">7EVEN BY
+                PENGPLAY</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant max-w-prose" data-design-text-token="body-sm">
               SEVEN STEPS. SEVEN MINES. Official game website, ruleset, and player guide for 7EVEN by pengplay.
             </p>
-<div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
-<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-md">pengplay.dev</span>
-</a>
-<a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change" href="https://discord.com" rel="noopener noreferrer" target="_blank">
-<span data-design-text-token="label-md">Discord Community</span>
-</a>
-</div>
-</div>
-<!-- Navigation Column -->
-<div class="md:col-span-4 flex flex-col gap-gutter-sm">
-<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Navigation</h2>
-<ul class="flex flex-col gap-gutter-xs">
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
-</ul>
-</div>
-<!-- Legal Column -->
-<div class="md:col-span-3 flex flex-col gap-gutter-sm">
-<h2 class="font-label text-label-md text-outline uppercase tracking-wider" data-design-text-token="label-md">Legal</h2>
-<ul class="flex flex-col gap-gutter-xs">
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
-<li><a class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change" href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
-</ul>
-</div>
-</div>
-<div class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
-<p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+              <a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change"
+                href="https://pengplay.dev" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-md">pengplay.dev</span>
+              </a>
+              <a class="font-label text-label-md text-secondary hover:text-primary transition-colors duration-state-change"
+                href="https://discord.com" rel="noopener noreferrer" target="_blank">
+                <span data-design-text-token="label-md">Discord Community</span>
+              </a>
+            </div>
+          </div>
+          <!-- Navigation Column -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h2 class="font-label text-label-md text-outline uppercase tracking-wider"
+              data-design-text-token="label-md">Navigation</h2>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="index.html"><span data-design-text-token="body-sm">Overview</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="how-to-play.html"><span data-design-text-token="body-sm">How to Play</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="game-rules.html"><span data-design-text-token="body-sm">Game Rules</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="peng-coins.html"><span data-design-text-token="body-sm">Peng Coins</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="faq.html"><span data-design-text-token="body-sm">FAQ</span></a></li>
+            </ul>
+          </div>
+          <!-- Legal Column -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h2 class="font-label text-label-md text-outline uppercase tracking-wider"
+              data-design-text-token="label-md">Legal</h2>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="terms.html"><span data-design-text-token="body-sm">Terms of Service</span></a></li>
+              <li><a
+                  class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change"
+                  href="privacy.html"><span data-design-text-token="body-sm">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
             © 2026 pengplay. All rights reserved. Peng Coins hold no real-world monetary value.
           </p>
-<span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec 2026</span>
-</div>
-</div>
-</footer>
-</div>
-<script>
+          <span class="font-mono text-mono-sm text-outline" data-design-text-token="mono-sm">v1.0 · Updated Dec
+            2026</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
     (function () {
       const toggleBtn = document.getElementById('mobile-menu-toggle');
       const drawer = document.getElementById('mobile-nav-drawer');
@@ -728,4 +934,6 @@
       }
     })();
   </script>
-</body></html>
+</body>
+
+</html>
